@@ -4,7 +4,7 @@
 
 ![image](https://github.com/Arunkarthick5051/AWS/assets/138747495/2f06ec4a-3dce-405c-a3b8-bb7010ec1a21)
 
-Check ENA version 2023 Amazon AMI****
+**Check ENA version 2023 Amazon AMI**
 
 `ethtool -1 ens5`
 
